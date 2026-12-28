@@ -14,6 +14,10 @@
 
 致力于打造极简、高效、无干扰的英语单词默写体验，让单词记忆更高效、学习更专注。
 
+[![Try 英语单词默写表 on Socialistic](https://socialistic.ai/api/embed/english-word-dictation-sheet-c63e50?lang=zh)](https://socialistic.ai/zh/skill/english-word-dictation-sheet-c63e50?utm_source=github&utm_medium=readme&utm_campaign=20260601-kids-practice-toolsmiths&utm_content=badge)
+
+无需下载源码或本地配置，可直接打开链接[在线生成可打印的英语单词默写表](https://socialistic.ai/zh/skill/english-word-dictation-sheet-c63e50?utm_source=github&utm_medium=readme&utm_campaign=20260601-kids-practice-toolsmiths&utm_content=hyperlink)（导入 `英文=中文` TXT 词表即可自动分页，支持显示/隐藏答案与 A4 打印）。
+
 ## ✨ 核心特性
 ### 🎯 核心功能
 - **自定义词库导入**：支持 TXT 文本批量导入单词，一键解析生成默写表
@@ -37,7 +41,7 @@
 ## 🚀 快速开始
 ### 1. 极简使用（无需部署）
 1. 下载项目源码
-2. 直接用浏览器打开 `index.html` 文件
+2. 直接用浏览器打开 `单词复习系统.html` 文件
 3. 立即使用，无需配置环境、无需依赖安装
 
 ### 2. 自定义词库导入
